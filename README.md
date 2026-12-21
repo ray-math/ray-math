@@ -10,7 +10,7 @@
   <a href="https://www.youtube.com/@Ray수학/videos">최신 영상 보기</a>　 · 　<a href="https://raymath.pages.dev">수학 이야기 읽기</a>
 </p>
 
-[![최근 1년 GitHub 커밋과 기여 기록](https://raw.githubusercontent.com/ray-math/ray-math/activity/activity.svg)](https://github.com/ray-math?tab=overview#js-contribution-activity)
+<p align="center"><img src="https://raw.githubusercontent.com/ray-math/ray-math/activity/commits.svg" alt="최근 1년 커밋 수" width="248"></p>
 
 ### 직접 탐구하기
 
