@@ -12,21 +12,26 @@ def api(path, data=None):
 query = """query {user(login:"ray-math"){contributionsCollection{totalCommitContributions}}}"""
 data = api("graphql",{"query":query})["data"]["user"]["contributionsCollection"]
 count = int(data["totalCommitContributions"])
-svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="248" height="32" viewBox="0 0 248 32">
-<rect width="248" height="32" rx="16" fill="#004A85"/>
-<path d="M13 16h22" stroke="#ffffff" stroke-width="2"/>
-<circle cx="24" cy="16" r="5" fill="#004A85" stroke="#ffffff" stroke-width="2"/>
-<text x="44" y="21" font-family="Segoe UI,Arial,sans-serif" font-size="14" fill="#e1eef9"><tspan fill="#ffffff" font-weight="700">{count:,} commits</tspan> · last 12 months</text>
+def render(accent, muted):
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="260" height="24" viewBox="0 0 260 24">
+<g fill="none" stroke="{accent}" stroke-width="1.7" stroke-linecap="round">
+<path d="M21 12h5m8 0h5"/><circle cx="30" cy="12" r="4"/>
+</g>
+<text x="49" y="17" font-family="Segoe UI,Arial,sans-serif" font-size="14" fill="{muted}"><tspan fill="{accent}" font-weight="600">{count:,}</tspan> commits · last 12 months</text>
 </svg>"""
-payload = base64.b64encode(svg.encode()).decode()
-print(count)
-path="repos/ray-math/ray-math/contents/blue-commits.svg"
-try:
-    old=api(path+"?ref=activity")
-except urllib.error.HTTPError as e:
-    if e.code!=404:raise
-    old={}
-if "".join(old.get("content","").split())!=payload:
-    fields={"branch":"activity","message":"Refresh commit count","content":payload}
-    if old:fields["sha"]=old["sha"]
-    api(path,fields)
+
+def publish(theme, accent, muted):
+    payload = base64.b64encode(render(accent, muted).encode()).decode()
+    path=f"repos/ray-math/ray-math/contents/commit-stat-{theme}.svg"
+    try:
+        old=api(path+"?ref=activity")
+    except urllib.error.HTTPError as e:
+        if e.code!=404:raise
+        old={}
+    if "".join(old.get("content","").split())!=payload:
+        fields={"branch":"activity","message":"Refresh commit count","content":payload}
+        if old:fields["sha"]=old["sha"]
+        api(path,fields)
+
+publish("light", "#004A85", "#59636e")
+publish("dark", "#98cafa", "#adb7c3")
