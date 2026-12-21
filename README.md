@@ -4,7 +4,7 @@
   <a href="https://github.com/ray-math/raymath-code-archive/blob/main/INDEX.md"><strong>프로젝트 목록</strong></a>　 · 　<a href="https://www.youtube.com/@Ray수학">YouTube</a>　 · 　<a href="https://raymath.pages.dev">블로그</a>
 </p>
 
-**[RayMath Code Archive](https://github.com/ray-math/raymath-code-archive)**에는 Ray수학 영상과 글에 사용한 Manim 시각화와 Python 실험 코드가 있습니다. 영상에서 본 장면이 궁금하다면 프로젝트 목록에서 날짜와 제목으로 찾아보세요.
+[**RayMath Code Archive**](https://github.com/ray-math/raymath-code-archive)에는 Ray수학 영상과 글에 사용한 Manim 시각화와 Python 실험 코드가 있습니다. 영상에서 본 장면이 궁금하다면 프로젝트 목록에서 날짜와 제목으로 찾아보세요.
 
 ---
 
