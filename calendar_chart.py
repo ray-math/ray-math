@@ -13,14 +13,14 @@ query = """query {user(login:"ray-math"){contributionsCollection{totalCommitCont
 data = api("graphql",{"query":query})["data"]["user"]["contributionsCollection"]
 count = int(data["totalCommitContributions"])
 svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="248" height="32" viewBox="0 0 248 32">
-<rect width="248" height="32" rx="16" fill="#1b2035"/>
-<path d="M13 16h22" stroke="#83ecd5" stroke-width="2"/>
-<circle cx="24" cy="16" r="5" fill="#1b2035" stroke="#83ecd5" stroke-width="2"/>
-<text x="44" y="21" font-family="Segoe UI,Arial,sans-serif" font-size="14" fill="#e1e5fa"><tspan fill="#83ecd5" font-weight="700">{count:,} commits</tspan> · last 12 months</text>
+<rect width="248" height="32" rx="16" fill="#004A85"/>
+<path d="M13 16h22" stroke="#ffffff" stroke-width="2"/>
+<circle cx="24" cy="16" r="5" fill="#004A85" stroke="#ffffff" stroke-width="2"/>
+<text x="44" y="21" font-family="Segoe UI,Arial,sans-serif" font-size="14" fill="#e1eef9"><tspan fill="#ffffff" font-weight="700">{count:,} commits</tspan> · last 12 months</text>
 </svg>"""
 payload = base64.b64encode(svg.encode()).decode()
 print(count)
-path="repos/ray-math/ray-math/contents/commits.svg"
+path="repos/ray-math/ray-math/contents/blue-commits.svg"
 try:
     old=api(path+"?ref=activity")
 except urllib.error.HTTPError as e:
