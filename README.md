@@ -10,6 +10,8 @@
   <a href="https://www.youtube.com/@Ray수학/videos">최신 영상 보기</a>　 · 　<a href="https://raymath.pages.dev">수학 이야기 읽기</a>
 </p>
 
+[![최근 1년 GitHub 커밋과 기여 기록](https://raw.githubusercontent.com/ray-math/ray-math/activity/activity.svg)](https://github.com/ray-math?tab=overview#js-contribution-activity)
+
 ### 직접 탐구하기
 
 [**RayMath Labs**](https://ray-math.github.io/labs/)　운동 데이터와 확률을 직접 다뤄 보는 수학 실험실
