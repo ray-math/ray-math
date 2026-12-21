@@ -1,4 +1,4 @@
-<h1 align="center">Ray수학</h1>
+[![Ray수학 이름 카드](assets/ray-card.webp)](https://www.youtube.com/@Ray수학)
 
 <p align="center"><strong>영상으로 보고, 글로 읽고, 코드로 실험하는 수학</strong></p>
 
