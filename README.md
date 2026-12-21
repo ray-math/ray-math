@@ -1,16 +1,16 @@
-[![Ray수학 이름 카드](assets/ray-card.webp)](https://www.youtube.com/@Ray수학)
+[![Ray수학 이름 카드](assets/ray-hold.webp)](https://www.youtube.com/@Ray수학)
 
-<p align="center"><strong>영상으로 보고, 글로 읽고, 코드로 실험하는 수학</strong></p>
+<p align="center"><strong>What is cooler than magic? Math!</strong></p>
 
 <p align="center">
-  <a href="https://www.youtube.com/@Ray수학"><img alt="Ray수학 유튜브" height="42" src="assets/youtube.png"></a>　<a href="https://raymath.pages.dev"><img alt="Ray수학 블로그" height="42" src="assets/blog.png"></a>
+  <a href="https://www.youtube.com/@Ray수학"><img alt="Ray수학 유튜브" height="42" src="assets/youtube.png"></a>　<a href="https://raymath.pages.dev"><img alt="Ray수학 블로그" height="42" src="assets/blog-blue.png"></a>
 </p>
 
 <p align="center">
   <a href="https://www.youtube.com/@Ray수학/videos">최신 영상 보기</a>　 · 　<a href="https://raymath.pages.dev">수학 이야기 읽기</a>
 </p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/ray-math/ray-math/activity/commits.svg" alt="최근 1년 커밋 수" width="248"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ray-math/ray-math/activity/blue-commits.svg" alt="최근 1년 커밋 수" width="248"></p>
 
 ### 직접 탐구하기
 
