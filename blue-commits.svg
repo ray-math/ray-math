@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="32" viewBox="0 0 248 32">
+<rect width="248" height="32" rx="16" fill="#004A85"/>
+<path d="M13 16h22" stroke="#ffffff" stroke-width="2"/>
+<circle cx="24" cy="16" r="5" fill="#004A85" stroke="#ffffff" stroke-width="2"/>
+<text x="44" y="21" font-family="Segoe UI,Arial,sans-serif" font-size="14" fill="#e1eef9"><tspan fill="#ffffff" font-weight="700">572 commits</tspan> · last 12 months</text>
+</svg>
